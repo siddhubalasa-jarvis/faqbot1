@@ -1,0 +1,10 @@
+[
+ {"q": ["Where is the college located?", "address", "how to reach college"], "a": "Raghu Engineering College is at Modavalasa, Andhra Pradesh 531162, near Vizianagaram and Visakhapatnam."},
+ {"q": ["When was the college established?", "which year started"], "a": "It was established in 2001."},
+ {"q": ["How can I get admission in B.Tech?", "btech admission process", "entrance exam"], "a": "B.Tech admission is based on your AP EAPCET rank through counselling."},
+ {"q": ["How can I get admission in M.Tech?", "mtech admission"], "a": "M.Tech admission is based on GATE or AP PGECET scores."},
+ {"q": ["What is the college code?", "EAPCET code"], "a": "The college code is RAGU. Please confirm it on the official counselling list."},
+ {"q": ["What courses are offered?", "branches available", "departments"], "a": "B.Tech branches include CSE, ECE, EEE, IT and Mechanical, among others. M.Tech programmes are also offered."},
+ {"q": ["What is the fee structure?", "tuition fees"], "a": "Fees change by year and category. Please contact the admissions office."},
+ {"q": ["How are the placements?", "which companies recruit"], "a": "The Training and Placement cell supports students. Ask the college for the latest placement report."}
+]
